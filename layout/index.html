@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+    <body class="bg-body">
+    <header>
+        <div class="header_wrapper">
+            <ul class="nav header_nav">
+                    <li class="nav_item"><a href="#">О проекте</a></li>
+                    <li class="nav_item active"><a href="#">Главная</a></li>
+                    <li class="nav_item"><a href="#">Контакты</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+         <div class="container">
+             <div class="form_wrapper">
+                <form action="" class="form">
+                    <label for="goal-select">Ваша цель</label>
+                    <select name="goal" id="goal-select">
+                        <option value="" selected >Выберете цель тренировки</option>
+                        <option value="loss">Похудение</option>
+                        <option value="power">Сила</option>
+                        <option value="endurance">Выносливость</option>
+                    </select>
+
+                    <label for="level-select">Ваша уровень</label>
+                    <select name="level" id="level-select">
+                        <option value="" selected >Выберете уровень тренировки</option>
+                        <option value="beginner">Начинающий</option>
+                        <option value="meddium">Средний</option>
+                        <option value="permanent">Продолжающий</option>
+                    </select>
+
+                    <label for="level-select">Тип тренировки</label>
+                    <select name="type" id="type-select">
+                        <option value="" selected >Выберете тип тренировки</option>
+                        <option value="Full">Все тело</option>
+                        <option value="back">Спина + руки</option>
+                        <option value="buttocks">Ягодицы + ноги</option>
+                        <option value="press">Пресс + кор</option>
+                    </select>
+
+                    <button type="submit" name="generate" class="btn"> Сгенерировать тренировку</button>
+
+                </form>
+          </div>  
+         </div>    
+    </main>
+
+
+</body>
+</html>
